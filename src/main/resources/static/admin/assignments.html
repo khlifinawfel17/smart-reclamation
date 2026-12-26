@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Affectations · Smart Réclamation</title>
+<link rel="icon" href="/images/icons/favicon.png">
+<link rel="apple-touch-icon" href="/images/icons/apple.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#113054">
+<link rel="stylesheet" href="/css/pwa.css">
+<script defer src="/js/pwa.js"></script>
+<link rel="stylesheet" href="/assets/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="/assets/icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/client.css">
+<link rel="stylesheet" href="/css/admin.css">
+
+</head>
+<body class="client-page admin">
+<a href="#main" class="skip">Aller au contenu</a>
+<aside id="sidebar" aria-label="Administration"></aside>
+<div class="workspace"><header id="client-header"></header>
+<main id="main">
+<p id="notice" role="status">Chargement…</p>
+<button id="retry" class="action secondary" hidden>Réessayer</button>
+<section id="welcome" hidden>
+<div class="greeting"><h1>Affectation des réclamations</h1><button class="action secondary" id="refresh">Actualiser</button></div>
+<section class="panel"><form id="filters" class="filter-grid"><label>Rechercher<input type="search" name="keyword" maxlength="150"></label>
+<label>Affectation<select name="assigned"><option value="false">Non affectées</option><option value="true">Affectées</option><option value="">Toutes</option></select></label>
+<label>Catégorie<select name="category" id="category"></select></label>
+<label>Priorité<select name="priority" id="priority"></select></label>
+<label>Statut<select name="status" id="status"></select></label>
+<label>Tri<select name="sort"><option value="createdAt,desc">Plus récentes</option><option value="createdAt,asc">Plus anciennes</option><option value="priority,desc">Priorité décroissante</option><option value="reference,asc">Référence</option></select></label>
+</form><p id="scope"></p><p id="list-error" role="alert" hidden></p>
+<div id="results"></div>
+<div class="admin-actions"><button class="action secondary" id="previous">Précédent</button><span id="count"></span><button class="action secondary" id="next">Suivant</button></div></section>
+
+</section></main></div>
+<dialog id="summary-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title"></h2><dl id="dialog-body"></dl>
+<form method="dialog"><button class="action secondary">Fermer</button></form></dialog>
+<script type="module" src="/js/admin/assignments.js"></script>
+</body></html>

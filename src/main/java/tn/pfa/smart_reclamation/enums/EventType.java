@@ -1,0 +1,5 @@
+package tn.pfa.smart_reclamation.enums;
+
+public enum EventType {
+    CREATED, STATUS_CHANGED, ASSIGNED, REASSIGNED, PUBLIC_COMMENT_ADDED, INTERNAL_NOTE_ADDED, AI_REVIEWED, LEGACY
+}

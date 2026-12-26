@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gestion des employés · Smart Réclamation</title>
+<link rel="icon" href="/images/icons/favicon.png">
+<link rel="apple-touch-icon" href="/images/icons/apple.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#113054">
+<link rel="stylesheet" href="/css/pwa.css">
+<script defer src="/js/pwa.js"></script>
+<link rel="stylesheet" href="/assets/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="/assets/icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/client.css">
+<link rel="stylesheet" href="/css/admin.css">
+
+</head>
+<body class="client-page admin">
+<a href="#main" class="skip">Aller au contenu</a>
+<aside id="sidebar" aria-label="Administration"></aside>
+<div class="workspace"><header id="client-header"></header>
+<main id="main">
+<p id="notice" role="status">Chargement…</p>
+<button id="retry" class="action secondary" hidden>Réessayer</button>
+<section id="welcome" hidden>
+<div class="greeting"><h1>Gestion des employés</h1><button id="add" class="action">Ajouter un employé</button></div>
+<section class="panel">
+<form id="filters" class="filter-grid"><label>Rechercher<input type="search" name="keyword" maxlength="150"></label>
+<label>État<select name="enabled"><option value="">Tous</option><option value="true">Actif</option><option value="false">Inactif</option></select></label>
+<label>Tri<select name="sort"><option value="name">Nom complet</option><option value="username">Identifiant</option><option value="email">E-mail</option><option value="workload">Charge croissante</option></select></label></form>
+<p id="list-error" role="alert" hidden></p>
+<div id="results"></div>
+<div class="admin-actions"><button class="action secondary" id="previous">Précédent</button><span id="count"></span><button class="action secondary" id="next">Suivant</button></div></section>
+<dialog id="create" aria-labelledby="new-title"><h2 id="new-title">Ajouter un employé</h2>
+<form id="account" class="case-form" autocomplete="off"><label>Prénom<input required name="firstName" maxlength="45"></label>
+<label>Nom<input required name="lastName" maxlength="45"></label>
+<label>E-mail<input required type="email" name="email" maxlength="150"></label>
+<label>Téléphone<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Numéro de téléphone" pattern="(\+216)?[0-9]{8}"></label>
+<label>Nom d’utilisateur<input name="username" required minlength="3" maxlength="50" pattern="[A-Za-z0-9._\-]+"></label>
+<label>Mot de passe initial<input required type="password" autocomplete="new-password" name="password" minlength="8" maxlength="72"></label>
+<label>Confirmer le mot de passe<input required type="password" autocomplete="new-password" name="confirmation"></label>
+<p id="error" role="alert" hidden></p>
+<div class="admin-actions"><button class="action">Créer</button><button class="action secondary" type="button" id="cancel">Annuler</button></div>
+</form></dialog>
+</section></main></div>
+<dialog id="summary-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title"></h2><dl id="dialog-body"></dl>
+<form method="dialog"><button class="action secondary">Fermer</button></form></dialog>
+<script type="module" src="/js/admin/employees.js"></script>
+</body></html>

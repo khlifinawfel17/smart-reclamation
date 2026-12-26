@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Traitement du dossier · Smart Réclamation</title>
+<link rel="icon" href="/images/icons/favicon.png">
+<link rel="apple-touch-icon" href="/images/icons/apple.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#113054">
+<link rel="stylesheet" href="/css/pwa.css">
+<script defer src="/js/pwa.js"></script>
+<link rel="stylesheet" href="/assets/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="/assets/icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/client.css">
+<link rel="stylesheet" href="/css/employee.css">
+<link rel="stylesheet" href="/css/ai-assistant.css">
+</head>
+<body class="client-page">
+<a href="#main" class="skip">Aller au contenu</a>
+<aside id="sidebar" aria-label="Espace employé"></aside>
+<div class="workspace">
+<header id="client-header"></header>
+<main id="main">
+<p id="notice" role="status">Chargement du dossier…</p>
+<button id="retry" class="action secondary" hidden>Réessayer</button>
+<section id="welcome" hidden>
+<nav aria-label="Fil d’Ariane"><a href="dashboard.html">Tableau de bord</a> / <a href="reclamations.html">Mes réclamations</a> / <span id="reference"></span></nav>
+<div id="treatment-root"></div>
+</section>
+</main></div>
+<dialog id="summary-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title"></h2><dl id="dialog-body"></dl><form method="dialog"><button class="action secondary">Fermer</button></form></dialog>
+<script type="module" src="/js/employee/reclamation-details.js"></script>
+</body></html>

@@ -1,0 +1,18 @@
+#report > h2 { margin: 1.5rem 0 1rem; color: var(--navy); font-size: 1.35rem; }
+#report #metrics article { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; }
+#report #metrics strong { font-size: 1.65rem; }
+#report .plot { height: 260px; }
+#report summary { color: #085489; margin-top: .8rem; cursor: pointer; }
+#report .charts > :first-child { grid-column: 1 / -1; }
+#report .charts > :last-child:nth-child(even) { grid-column: 1 / -1; }
+#insights { margin: 0; padding-left: 1.3rem; line-height: 1.9; }
+#loads .plot { height: 300px; }
+#report .table-wrap { margin: 1rem 0; }
+#filters label[hidden] { display: none; }
+#progress-message:empty { display:none; }
+#report .app-table td { min-width: 90px; }
+#report .app-table td:first-child { min-width: 115px; }
+@media (max-width: 520px) {
+    #report .panel { padding: 1rem; }
+    #report #metrics strong { font-size: 1.2rem; }
+}

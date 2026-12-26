@@ -1,0 +1,135 @@
+{
+  "INTERNET": [
+    {
+      "text": "Vérifier la disponibilité du réseau dans la zone concernée.",
+      "hints": [
+        "coupure",
+        "panne"
+      ],
+      "requiresMatch": false
+    },
+    {
+      "text": "Contrôler l’état de la ligne et les paramètres du modem.",
+      "hints": [
+        "modem",
+        "fibre"
+      ],
+      "requiresMatch": false
+    },
+    {
+      "text": "Examiner les résultats des redémarrages déjà signalés.",
+      "hints": [
+        "redemarre",
+        "redemarrages"
+      ],
+      "requiresMatch": true
+    }
+  ],
+  "TELEPHONE": [
+    {
+      "text": "Contrôler l’état de la ligne téléphonique.",
+      "hints": [
+        "ligne",
+        "appels"
+      ],
+      "requiresMatch": false
+    },
+    {
+      "text": "Vérifier la couverture mobile dans la zone concernée.",
+      "hints": [
+        "mobile",
+        "couverture"
+      ],
+      "requiresMatch": true
+    },
+    {
+      "text": "Vérifier la carte SIM avec le client si nécessaire.",
+      "hints": [
+        "sim"
+      ],
+      "requiresMatch": true
+    }
+  ],
+  "FACTURATION": [
+    {
+      "text": "Examiner les lignes contestées de la facture.",
+      "hints": [
+        "facture",
+        "frais"
+      ],
+      "requiresMatch": false
+    },
+    {
+      "text": "Comparer le montant facturé avec l’offre souscrite.",
+      "hints": [
+        "montant"
+      ],
+      "requiresMatch": false
+    },
+    {
+      "text": "Vérifier les paiements enregistrés.",
+      "hints": [
+        "paiement"
+      ],
+      "requiresMatch": true
+    }
+  ],
+  "RECHARGE": [
+    {
+      "text": "Vérifier l’enregistrement de la recharge.",
+      "hints": [
+        "recharge"
+      ],
+      "requiresMatch": false
+    },
+    {
+      "text": "Comparer le solde affiché avec les opérations enregistrées.",
+      "hints": [
+        "solde",
+        "credit"
+      ],
+      "requiresMatch": false
+    }
+  ],
+  "ABONNEMENT": [
+    {
+      "text": "Vérifier les conditions de l’offre concernée.",
+      "hints": [
+        "offre",
+        "offres"
+      ],
+      "requiresMatch": false
+    },
+    {
+      "text": "Comparer les services demandés avec le forfait souscrit.",
+      "hints": [
+        "forfait",
+        "abonnement"
+      ],
+      "requiresMatch": false
+    }
+  ],
+  "AUTRE": [
+    {
+      "text": "Demander une vérification humaine pour préciser le service concerné.",
+      "hints": [],
+      "requiresMatch": false
+    },
+    {
+      "text": "Consulter le suivi des contacts déjà signalés au service client.",
+      "hints": [
+        "contacte",
+        "assistance"
+      ],
+      "requiresMatch": true
+    },
+    {
+      "text": "Orienter le dossier vers le support technique pour diagnostic.",
+      "hints": [
+        "technique",
+        "panne"
+      ],
+      "requiresMatch": true
+    }
+  ]
+}

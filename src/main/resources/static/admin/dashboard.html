@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Administration · Smart Réclamation</title>
+<link rel="icon" href="/images/icons/favicon.png">
+<link rel="apple-touch-icon" href="/images/icons/apple.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#113054">
+<link rel="stylesheet" href="/css/pwa.css">
+<script defer src="/js/pwa.js"></script>
+<link rel="stylesheet" href="/assets/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="/assets/icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/client.css">
+<link rel="stylesheet" href="/css/admin.css">
+<script src="/assets/chart.umd.js"></script>
+</head>
+<body class="client-page admin">
+<a href="#main" class="skip">Aller au contenu</a>
+<aside id="sidebar" aria-label="Administration"></aside>
+<div class="workspace"><header id="client-header"></header>
+<main id="main">
+<p id="notice" role="status">Chargement…</p>
+<button id="retry" class="action secondary" hidden>Réessayer</button>
+<section id="welcome" hidden>
+<div class="greeting"><div><h1>Bonjour, <span id="first-name"></span></h1>
+<p>Supervisez les réclamations, les affectations et l'activité de votre équipe depuis votre espace d'administration.</p></div>
+<button id="refresh" class="action secondary">Actualiser</button></div>
+<div class="stats" id="metrics"></div>
+<div id="charts" class="charts"></div>
+<section class="panel"><h2>Réclamations prioritaires</h2><div id="urgent"></div></section>
+<section class="panel" id="libres"><h2>Dernières réclamations non affectées</h2><div id="unassigned"></div></section>
+<section class="panel" id="equipe"><h2>Charge de l’équipe</h2><p>Résolutions des sept derniers jours · aperçu par ordre alphabétique</p><div id="team"></div></section>
+<section class="panel"><h2>Activité récente</h2><div id="events"></div></section>
+<section class="panel"><h2>Activité du module IA</h2><p id="availability"></p><div id="analyses"></div></section>
+</section></main></div>
+<dialog id="summary-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title"></h2><dl id="dialog-body"></dl>
+<form method="dialog"><button class="action secondary">Fermer</button></form></dialog>
+<script type="module" src="/js/admin/dashboard.js"></script>
+</body></html>

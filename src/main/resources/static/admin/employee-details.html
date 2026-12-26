@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiche employé · Smart Réclamation</title>
+<link rel="icon" href="/images/icons/favicon.png">
+<link rel="apple-touch-icon" href="/images/icons/apple.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#113054">
+<link rel="stylesheet" href="/css/pwa.css">
+<script defer src="/js/pwa.js"></script>
+<link rel="stylesheet" href="/assets/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="/assets/icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/client.css">
+<link rel="stylesheet" href="/css/admin.css">
+
+</head>
+<body class="client-page admin">
+<a href="#main" class="skip">Aller au contenu</a>
+<aside id="sidebar" aria-label="Administration"></aside>
+<div class="workspace"><header id="client-header"></header>
+<main id="main">
+<p id="notice" role="status">Chargement…</p>
+<button id="retry" class="action secondary" hidden>Réessayer</button>
+<section id="welcome" hidden>
+<a href="employees.html">← Gestion des employés</a>
+<div class="greeting"><h1 id="name"></h1><button class="action secondary" id="toggle"></button></div>
+<section class="panel"><p id="identity"></p><form id="account" class="case-form"><label>Prénom<input required name="firstName" maxlength="45"></label>
+<label>Nom<input required name="lastName" maxlength="45"></label>
+<label>E-mail<input required type="email" name="email" maxlength="150"></label>
+<label>Téléphone<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Numéro de téléphone" pattern="(\+216)?[0-9]{8}"></label>
+<button class="action">Enregistrer</button></form><p id="error" role="alert" hidden></p></section>
+<section class="panel"><h2>Réclamations affectées</h2>
+<p id="work"></p><a id="transfer">Gérer les affectations →</a>
+<form id="filters" class="filter-grid"><label>Statut<select name="status" id="status"></select></label></form>
+<p id="list-error" role="alert" hidden></p>
+<div id="results"></div>
+<div class="admin-actions"><button class="action secondary" id="previous">Précédent</button><span id="count"></span><button class="action secondary" id="next">Suivant</button></div></section>
+</section></main></div>
+<dialog id="summary-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title"></h2><dl id="dialog-body"></dl>
+<form method="dialog"><button class="action secondary">Fermer</button></form></dialog>
+<script type="module" src="/js/admin/employee-details.js"></script>
+</body></html>

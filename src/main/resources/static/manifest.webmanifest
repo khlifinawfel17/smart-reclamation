@@ -1,0 +1,11 @@
+{
+  "id": "/", "name": "Smart Réclamation", "short_name": "SmartRec",
+  "description": "Gestion intelligente des réclamations",
+  "start_url": "/", "scope": "/", "display": "standalone", "lang": "fr",
+  "theme_color": "#113054", "background_color": "#f4f8fc",
+  "icons": [
+    {"src":"/images/icons/smart-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"/images/icons/smart-512.png","sizes":"512x512","type":"image/png"},
+    {"src":"/images/icons/maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

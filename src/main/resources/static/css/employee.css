@@ -1,0 +1,19 @@
+.treatment {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 1.25rem;
+    overflow-wrap: anywhere;
+}
+.treatment .panel { margin: 0 0 1rem; }
+.treatment h2 { margin-bottom: .8rem; }
+#description { margin-bottom: 1.2rem; }
+.treatment .private { background: #fff9eb; border-left: 4px solid #bd7800; }
+#actions { display: flex; gap: .65rem; flex-wrap: wrap; }
+#dates, .treatment small { display: block; color: #50627a; font-size: .875rem; }
+#description, .treatment .note p, #timeline p { white-space: pre-wrap; }
+#transition { width: min(93vw, 30rem); }
+#subject { overflow-wrap: anywhere; min-width: 0; }
+@media (max-width: 950px) {
+    .treatment { grid-template-columns: minmax(0, 1fr); gap: 0; }
+}

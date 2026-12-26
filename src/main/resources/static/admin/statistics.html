@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statistiques · Smart Réclamation</title>
+<link rel="icon" href="/images/icons/favicon.png">
+<link rel="apple-touch-icon" href="/images/icons/apple.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#113054">
+<link rel="stylesheet" href="/css/pwa.css">
+<script defer src="/js/pwa.js"></script>
+<link rel="stylesheet" href="/assets/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="/assets/icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/client.css">
+<link rel="stylesheet" href="/css/admin.css">
+
+<link rel="stylesheet" href="/css/statistics.css">
+<script src="/assets/chart.umd.js"></script>
+</head>
+<body class="client-page admin">
+<a href="#main" class="skip">Aller au contenu</a>
+<aside id="sidebar" aria-label="Administration"></aside>
+<div class="workspace"><header id="client-header"></header>
+<main id="main">
+<p id="notice" role="status">Chargement…</p>
+<button id="retry" class="action secondary" hidden>Réessayer</button>
+<section id="welcome" hidden>
+<div class="greeting"><div><h1>Statistiques</h1><p id="period-label"></p></div>
+<button class="action secondary" id="refresh">Actualiser</button></div>
+<form id="filters" class="panel filter-grid">
+<label>Période<select name="period"><option value="TODAY">Aujourd’hui</option><option value="LAST_7">7 derniers jours</option>
+<option value="LAST_30" selected>30 derniers jours</option><option value="MONTH">Ce mois</option><option value="YEAR">Cette année</option><option value="CUSTOM">Personnalisée</option></select></label>
+<label hidden>Du<input type="date" name="from" disabled required></label><label hidden>Au<input type="date" name="to" disabled required></label>
+<label>Catégorie<select id="category" name="category"></select></label>
+<label>Priorité<select id="priority" name="priority"></select></label>
+<label>Statut actuel<select id="status" name="status"></select></label>
+<label>Employé<select id="responsible" name="employeeId"></select></label>
+</form>
+<p id="progress-message" role="status"></p>
+<div id="report" hidden>
+<h2>Dossiers créés sur la période</h2>
+<div class="stats" id="metrics"></div>
+<section class="panel"><h2>Observations</h2><ul id="insights"></ul></section>
+<div class="charts" id="distributions"></div>
+<section class="panel"><h2>Délais calendaires et ancienneté</h2><div id="delays"></div></section>
+<section class="panel"><h2>Charge de l’équipe</h2>
+<p>Affectations actuelles toutes dates confondues et résolutions de la période par auteur.</p>
+<div id="loads"></div><div id="team"></div>
+<div class="admin-actions"><button class="action secondary" id="previous">Précédent</button><span id="page"></span><button class="action secondary" id="next">Suivant</button></div></section>
+<h2>Intelligence artificielle</h2><p>Analyses demandées pendant la période, relances comprises.</p>
+<section class="panel"><div id="ai-counts"></div></section>
+<div id="ai-charts" class="charts"></div>
+<section class="panel"><h2>Comparaison des sources</h2><div id="providers"></div>
+<p>Les échecs sans fournisseur identifié sont comptés séparément. Le taux porte sur les traitements terminés ou échoués.</p></section>
+<section class="panel"><h2>Évaluation de classification · Task 25</h2>
+<p>42 dossiers fictifs annotés · 15 décembre 2026 · moyennes macro sur six catégories. Ces mesures sont indépendantes de la période sélectionnée.</p>
+<div id="evaluation"></div></section>
+</div>
+</section></main></div>
+<dialog id="summary-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title"></h2><dl id="dialog-body"></dl>
+<form method="dialog"><button class="action secondary">Fermer</button></form></dialog>
+<script type="module" src="/js/admin/statistics.js"></script>
+</body></html>

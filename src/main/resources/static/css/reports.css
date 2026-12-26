@@ -1,0 +1,7 @@
+#metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1rem;margin:1rem 0}
+#metrics div{display:grid;gap:.5rem;background:#edf6fc;color:#113054;padding:1rem;border-radius:1rem}
+#metrics strong{font-size:1.6rem}
+#downloads{display:flex;flex-wrap:wrap;gap:.8rem}
+#downloads button{min-height:44px}
+#report{margin-top:1rem}
+#filters select{min-width:0;max-width:100%}

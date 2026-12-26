@@ -1,0 +1,9 @@
+.install-guide,.lost{font:1rem/1.55 system-ui,sans-serif;color:#113054;background:#f4f8fc;text-align:center;padding:1.5rem}
+.install-guide summary{cursor:pointer;padding:.6rem;font-weight:600}
+.install-guide p{max-width:46rem;margin:.6rem auto}
+.lost{margin:0;min-height:90vh;display:grid;place-items:center}
+.lost main{max-width:29rem;background:white;border-radius:1.4rem;padding:clamp(1rem,6vw,3rem);box-shadow:0 15px 56px #11305418}
+.lost img{border-radius:22%}
+.lost h1{line-height:1.2;font-size:clamp(1.35rem,5vw,2rem)}
+.lost button,#install-app{border:0;background:#1265ac;color:white;font:inherit;font-weight:600;border-radius:.7rem;padding:.8rem 1.3rem;cursor:pointer}
+#connection:not([hidden]){position:fixed;z-index:2000;bottom:1rem;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;background:#113054;color:white;border-radius:.6rem;padding:.7rem 1rem;pointer-events:none}

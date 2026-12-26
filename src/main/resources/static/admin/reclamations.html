@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toutes les réclamations · Smart Réclamation</title>
+<link rel="icon" href="/images/icons/favicon.png">
+<link rel="apple-touch-icon" href="/images/icons/apple.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#113054">
+<link rel="stylesheet" href="/css/pwa.css">
+<script defer src="/js/pwa.js"></script>
+<link rel="stylesheet" href="/assets/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="/assets/icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/client.css">
+<link rel="stylesheet" href="/css/admin.css">
+
+</head>
+<body class="client-page admin">
+<a href="#main" class="skip">Aller au contenu</a>
+<aside id="sidebar" aria-label="Administration"></aside>
+<div class="workspace"><header id="client-header"></header>
+<main id="main">
+<p id="notice" role="status">Chargement…</p>
+<button id="retry" class="action secondary" hidden>Réessayer</button>
+<section id="welcome" hidden>
+<div class="greeting"><h1>Toutes les réclamations</h1><button class="action secondary" id="refresh">Actualiser</button></div>
+<div id="metrics" class="stats"></div>
+<section class="panel"><form id="filters" class="filter-grid"><label>Rechercher<input type="search" name="keyword" maxlength="150"></label>
+<label>Affectation<select name="assigned"><option value="">Toutes</option><option value="false">Non affectées</option><option value="true">Affectées</option></select></label>
+<label>Catégorie<select name="category" id="category"></select></label>
+<label>Priorité<select name="priority" id="priority"></select></label>
+<label>Statut<select name="status" id="status"></select></label>
+<label>Tri<select name="sort"><option value="createdAt,desc">Plus récentes</option><option value="createdAt,asc">Plus anciennes</option><option value="priority,desc">Priorité décroissante</option><option value="reference,asc">Référence</option></select></label>
+<label>Responsable<select id="responsible" name="employeeId"><option value="">Tous</option></select></label>
+<label>Créée à partir du<input type="date" name="createdFrom"></label>
+<label>Jusqu’au<input type="date" name="createdTo"></label>
+<label>Ancienneté des dossiers actifs<select name="olderThanDays"><option value="">Toutes</option><option value="3">Plus de 3 jours</option><option value="7">Plus de 7 jours</option><option value="30">Plus de 30 jours</option></select></label>
+<button type="reset" class="action secondary">Réinitialiser les filtres</button>
+</form><p class="text-secondary">Les seuils d’ancienneté servent au suivi interne.</p><p id="list-error" role="alert" hidden></p>
+<div id="results"></div>
+<div class="admin-actions"><button class="action secondary" id="previous">Précédent</button><span id="count"></span><button class="action secondary" id="next">Suivant</button></div></section>
+
+</section></main></div>
+<dialog id="summary-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title"></h2><dl id="dialog-body"></dl>
+<form method="dialog"><button class="action secondary">Fermer</button></form></dialog>
+<script type="module" src="/js/admin/reclamations.js"></script>
+</body></html>
